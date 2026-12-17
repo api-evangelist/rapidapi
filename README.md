@@ -72,14 +72,12 @@ RapidAPI operates the world's largest API marketplace, connecting developers to 
 
 Everything profiled for RapidAPI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/rapidapi/](https://apis.io/providers/rapidapi/)** — or go straight to one of the APIs or properties below.
 
-### APIs (29)
+### APIs (48)
 
 - [RapidAPI Alerts API](https://apis.io/apis/rapidapi/rapidapi-alerts-api/) — Endpoints for configuring alert notifications when tests fail, including integrations with PagerDuty, Slack, and Twilio.
 - [RapidAPI Analytics API](https://apis.io/apis/rapidapi/rapidapi-analytics-api/) — Endpoints for retrieving gateway traffic analytics, including request counts, response times, error rates, and usage patterns.
 - [RapidAPI Applications API](https://apis.io/apis/rapidapi/rapidapi-applications-api/) — Endpoints for creating, updating, and deleting applications and their associated authorizations within the Enterprise Hub.
 - [RapidAPI Authentication API](https://apis.io/apis/rapidapi/rapidapi-authentication-api/) — Endpoints for configuring authentication schemes on gateways, including OAuth2, API key, header-based, and basic authentication.
-- [RapidAPI Categories API](https://apis.io/apis/rapidapi/rapidapi-categories-api/) — Endpoints for browsing API categories available on the marketplace, including Data, Sports, Finance, Travel, and Entertainment.
-- [RapidAPI Collections API](https://apis.io/apis/rapidapi/rapidapi-collections-api/) — Endpoints for browsing curated API collections organized around themes such as Top Meme APIs, Top Geocoding APIs, and other groupings.
 - [RapidAPI Definitions API](https://apis.io/apis/rapidapi/rapidapi-definitions-api/) — Endpoints for importing, exporting, and managing API definitions such as OpenAPI specifications and Postman Collections.
 - [RapidAPI Documentation API](https://apis.io/apis/rapidapi/rapidapi-documentation-api/) — Endpoints for generating and managing API documentation from project definitions and endpoint configurations.
 - [RapidAPI Endpoints API](https://apis.io/apis/rapidapi/rapidapi-endpoints-api/) — Endpoints for managing API endpoint configurations within a project, including creating, updating, and organizing endpoint groups.
@@ -96,13 +94,34 @@ Everything profiled for RapidAPI is published on APIs.io rather than in this rep
 - [RapidAPI Search API](https://apis.io/apis/rapidapi/rapidapi-search-api/) — Endpoints for searching and discovering APIs by keyword, category, collection, or advanced filters across the RapidAPI marketplace.
 - [RapidAPI Security API](https://apis.io/apis/rapidapi/rapidapi-security-api/) — Endpoints for configuring security policies such as IP allow and deny lists, CORS settings, and proxy secret validation.
 - [RapidAPI Snippets API](https://apis.io/apis/rapidapi/rapidapi-snippets-api/) — Endpoints for generating code snippets for API calls in multiple programming languages and libraries.
-- [RapidAPI Subscriptions API](https://apis.io/apis/rapidapi/rapidapi-subscriptions-api/) — Endpoints for managing API subscriptions, including subscribing to API plans, viewing active subscriptions, and usage analytics.
 - [RapidAPI Tags API](https://apis.io/apis/rapidapi/rapidapi-tags-api/) — The Tags API from RapidAPI — 2 operation(s) for tags.
 - [RapidAPI Tests API](https://apis.io/apis/rapidapi/rapidapi-tests-api/) — Endpoints for creating, reading, updating, deleting, and executing API tests, including functional and performance test flows.
 - [RapidAPI Transactions API](https://apis.io/apis/rapidapi/rapidapi-transactions-api/) — Endpoints for viewing and managing API transaction records, including usage data and billing information.
 - [RapidAPI Users API](https://apis.io/apis/rapidapi/rapidapi-users-api/) — Endpoints for managing users within the Enterprise Hub, including user roles, permissions, and account configurations.
-- [RapidAPI APIS API](https://apis.io/apis/rapidapi/rapidapi-apis-api/) — The Apis API from RapidAPI — 6 operation(s) for apis.
+- [Brazilian Invoice & Receipt PDF by leosanchees2014](https://apis.io/apis/rapidapi/leosanchees2014-brazilian-invoice-receipt-pdf-api-cpf-cnpj/) — Generates Brazilian invoice and receipt PDFs that carry CPF and CNPJ taxpayer identifiers.
+- [COI / ACORD 25 Verification by Aervik Labs](https://apis.io/apis/rapidapi/aervik-labs-certificate-of-insurance-verification-compliance-check-api/) — Extracts the fields of a certificate of insurance (ACORD 25) from a file URL or base64 image or PDF and checks them against compliance requirements.
+- [Compare Flight Prices by O'Bryan Software](https://apis.io/apis/rapidapi/o-bryan-software-compare-flight-prices/) — Compares live flight prices across online travel agencies including Expedia, Travelocity, Orbitz, Kayak and Priceline.
+- [Football98 by GiulianoCrescimbeni](https://apis.io/apis/rapidapi/giulianocrescimbeni-football98/) — Football data covering more than 315 competitions: fixtures, results, standings and live scores, updated continuously.
+- [Football Leagues by Yuvron](https://apis.io/apis/rapidapi/yuvron-football-leagues1/) — Standings, fixtures, results and live scores for sixteen competitions in Europe and the Americas.
+- [GSMArena Parser by controller2042000](https://apis.io/apis/rapidapi/controller2042000-gsmarenaparser/) — Normalized hardware specifications for more than 12,000 mobile devices, parsed from GSMArena. Not provided by GSMArena.
+- [HiringIndex by starnikovoleg](https://apis.io/apis/rapidapi/starnikovoleg-hiringindex/) — Job postings, job search and job listings collected directly from applicant tracking systems.
+- [Humble Bundle by Ziggoto](https://apis.io/apis/rapidapi/ziggoto-humble-bundle/) — Unofficial data on Humble Bundle bundles and their contents.
+- [Mangapi by pierre.carcellermeunier](https://apis.io/apis/rapidapi/pierre-carcellermeunier-mangapi3/) — Translates manga pages from one language to another, for example English to German.
+- [Tasty by apidojo](https://apis.io/apis/rapidapi/apidojo-tasty/) — Unofficial access to recipe, meal plan and ingredient data as shown on the Tasty site.
+- [tgAtlas Telegram by tgAtlas](https://apis.io/apis/rapidapi/tgatlas-telegram155/) — Reads public Telegram channels, groups and users through REST endpoints backed by MTProto. Not provided by Telegram.
+- [USPTO Trademark Search by pentium10](https://apis.io/apis/rapidapi/pentium10-uspto-trademark/) — Searches US trademark records by keyword, owner and attorney, and checks whether a trademark keyword is available. A third-party wrapper over USPTO data,…
+- [WhatsApp Data by ConvAPI](https://apis.io/apis/rapidapi/convapi-whatsapp-data10/) — Unofficial access to WhatsApp identity and profile information for a phone number. Not provided by WhatsApp or Meta.
+- [Rwanda Locations by victorkarangwa4](https://apis.io/apis/rapidapi/victorkarangwa4-rwanda/) — Rwanda's administrative divisions: provinces, Kigali city, districts, sectors, cells and villages.
+- [Access File Extractor by Flamingo APIs](https://apis.io/apis/rapidapi/flamingo-apis-access-file-extractor/) — Access File Extractor exports supported local scalar MDB/ACCDB tables to CSV ZIP or typed JSON.
+- [PatternCopy PDF by Flamingo APIs](https://apis.io/apis/rapidapi/flamingo-apis-patterncopy-pdf/) — PatternCopy PDF inspects supported PDFs and adds visible buyer-specific text while retaining supported original page geometry and PDF size layers.
+- [ShelfRelay ONIX by Flamingo APIs](https://apis.io/apis/rapidapi/flamingo-apis-shelfrelay-onix/) — ShelfRelay ONIX interprets authorized ONIX 3.0/3.1 feeds for physical-book WooCommerce catalog updates, including preview, selected price/availability and…
+- [CalcReceipt by Flamingo APIs](https://apis.io/apis/rapidapi/flamingo-apis-calcreceipt/) — CalcReceipt recalculates supported XLSX formula-cell caches with LibreOffice and returns a source-preserving workbook plus a typed calculation/preservation…
+- [ArchiveProof by Flamingo APIs](https://apis.io/apis/rapidapi/flamingo-apis-archiveproof/) — ArchiveProof validates authorized PDFs against an explicit PDF/A profile with veraPDF and compares rule-level findings before and after transformations.
+- [RapidAPI APIs API](https://apis.io/apis/rapidapi/rapidapi-apis-api/) — The APIs API from RapidAPI, for apis.
+- [RapidAPI Categories API](https://apis.io/apis/rapidapi/rapidapi-categories-api/) — Endpoints for browsing API categories available on the marketplace, including Data, Sports, Finance, Travel, and Entertainment.
+- [RapidAPI Collections API](https://apis.io/apis/rapidapi/rapidapi-collections-api/) — Endpoints for browsing curated API collections organized around themes such as Top Meme APIs, Top Geocoding APIs, and other groupings.
 - [RapidAPI Graph QL API](https://apis.io/apis/rapidapi/rapidapi-graph-ql-api/) — The single GraphQL endpoint that accepts all queries and mutations for managing the Enterprise Hub, including APIs, collections, organizations, users, and…
+- [RapidAPI Subscriptions API](https://apis.io/apis/rapidapi/rapidapi-subscriptions-api/) — Endpoints for managing API subscriptions, including subscribing to API plans, viewing active subscriptions, and usage analytics.
 
 ### Published properties
 
@@ -124,7 +143,7 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Rapidapi Agentic Access](https://apis.io/agentic-access/rapidapi/rapidapi-agentic-access/)
+- [RapidAPI Agentic Access](https://apis.io/agentic-access/rapidapi/rapidapi-agentic-access/)
 
 #### JSON Schema (66)
 
@@ -161,10 +180,10 @@ The data models the API reads and writes.
 
 Data models expressed in JSON Structure.
 
-- [Rapidapi Api Listing Structure](https://apis.io/json-structure/rapidapi/rapidapi-api-listing-structure/)
-- [Rapidapi Structure](https://apis.io/json-structure/rapidapi/rapidapi-structure/)
-- [Rapidapi Subscription Structure](https://apis.io/json-structure/rapidapi/rapidapi-subscription-structure/)
-- [Rapidapi Test Structure](https://apis.io/json-structure/rapidapi/rapidapi-test-structure/)
+- [RapidAPI Api Listing Structure](https://apis.io/json-structure/rapidapi/rapidapi-api-listing-structure/)
+- [RapidAPI Structure](https://apis.io/json-structure/rapidapi/rapidapi-structure/)
+- [RapidAPI Subscription Structure](https://apis.io/json-structure/rapidapi/rapidapi-subscription-structure/)
+- [RapidAPI Test Structure](https://apis.io/json-structure/rapidapi/rapidapi-test-structure/)
 
 #### JSON-LD (1)
 
@@ -182,9 +201,9 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Rapidapi List Apis Example](https://apis.io/examples/rapidapi/rapidapi-list-apis-example/)
-- [Rapidapi List Subscriptions Example](https://apis.io/examples/rapidapi/rapidapi-list-subscriptions-example/)
-- [Rapidapi List Tests Example](https://apis.io/examples/rapidapi/rapidapi-list-tests-example/)
+- [RapidAPI List Apis Example](https://apis.io/examples/rapidapi/rapidapi-list-apis-example/)
+- [RapidAPI List Subscriptions Example](https://apis.io/examples/rapidapi/rapidapi-list-subscriptions-example/)
+- [RapidAPI List Tests Example](https://apis.io/examples/rapidapi/rapidapi-list-tests-example/)
 
 #### Collections (35)
 
@@ -217,6 +236,37 @@ Postman and Open Collection request collections.
 - [RapidAPI Gateway Alerts Schedules API](https://apis.io/collections/rapidapi/open-rapidapi-schedules-api/)
 - …and 10 more published on APIs.io
 
+#### Overlays (29)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [RapidAPI Alerts Api Phrasing Overlay](https://apis.io/overlays/rapidapi/rapidapi-alerts-api-phrasing-overlay/)
+- [RapidAPI Analytics Api Phrasing Overlay](https://apis.io/overlays/rapidapi/rapidapi-analytics-api-phrasing-overlay/)
+- [RapidAPI Apis Api Phrasing Overlay](https://apis.io/overlays/rapidapi/rapidapi-apis-api-phrasing-overlay/)
+- [RapidAPI Applications Api Phrasing Overlay](https://apis.io/overlays/rapidapi/rapidapi-applications-api-phrasing-overlay/)
+- [RapidAPI Authentication Api Phrasing Overlay](https://apis.io/overlays/rapidapi/rapidapi-authentication-api-phrasing-overlay/)
+- [RapidAPI Categories Api Phrasing Overlay](https://apis.io/overlays/rapidapi/rapidapi-categories-api-phrasing-overlay/)
+- [RapidAPI Collections Api Phrasing Overlay](https://apis.io/overlays/rapidapi/rapidapi-collections-api-phrasing-overlay/)
+- [RapidAPI Definitions Api Phrasing Overlay](https://apis.io/overlays/rapidapi/rapidapi-definitions-api-phrasing-overlay/)
+- [RapidAPI Documentation Api Phrasing Overlay](https://apis.io/overlays/rapidapi/rapidapi-documentation-api-phrasing-overlay/)
+- [RapidAPI Endpoints Api Phrasing Overlay](https://apis.io/overlays/rapidapi/rapidapi-endpoints-api-phrasing-overlay/)
+- [RapidAPI Environments Api Phrasing Overlay](https://apis.io/overlays/rapidapi/rapidapi-environments-api-phrasing-overlay/)
+- [RapidAPI Executions Api Phrasing Overlay](https://apis.io/overlays/rapidapi/rapidapi-executions-api-phrasing-overlay/)
+- [RapidAPI Gateways Api Phrasing Overlay](https://apis.io/overlays/rapidapi/rapidapi-gateways-api-phrasing-overlay/)
+- [RapidAPI Graph Ql Api Phrasing Overlay](https://apis.io/overlays/rapidapi/rapidapi-graph-ql-api-phrasing-overlay/)
+- [RapidAPI Locations Api Phrasing Overlay](https://apis.io/overlays/rapidapi/rapidapi-locations-api-phrasing-overlay/)
+- [RapidAPI Organizations Api Phrasing Overlay](https://apis.io/overlays/rapidapi/rapidapi-organizations-api-phrasing-overlay/)
+- [RapidAPI Projects Api Phrasing Overlay](https://apis.io/overlays/rapidapi/rapidapi-projects-api-phrasing-overlay/)
+- [RapidAPI Rate Limiting Api Phrasing Overlay](https://apis.io/overlays/rapidapi/rapidapi-rate-limiting-api-phrasing-overlay/)
+- [RapidAPI Requests Api Phrasing Overlay](https://apis.io/overlays/rapidapi/rapidapi-requests-api-phrasing-overlay/)
+- [RapidAPI Routes Api Phrasing Overlay](https://apis.io/overlays/rapidapi/rapidapi-routes-api-phrasing-overlay/)
+- [RapidAPI Schedules Api Phrasing Overlay](https://apis.io/overlays/rapidapi/rapidapi-schedules-api-phrasing-overlay/)
+- [RapidAPI Search Api Phrasing Overlay](https://apis.io/overlays/rapidapi/rapidapi-search-api-phrasing-overlay/)
+- [RapidAPI Security Api Phrasing Overlay](https://apis.io/overlays/rapidapi/rapidapi-security-api-phrasing-overlay/)
+- [RapidAPI Snippets Api Phrasing Overlay](https://apis.io/overlays/rapidapi/rapidapi-snippets-api-phrasing-overlay/)
+- [RapidAPI Subscriptions Api Phrasing Overlay](https://apis.io/overlays/rapidapi/rapidapi-subscriptions-api-phrasing-overlay/)
+- …and 4 more published on APIs.io
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -228,26 +278,26 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Rapidapi Authentication](https://apis.io/security/rapidapi/rapidapi-authentication/)
-- [Rapidapi Domain Security](https://apis.io/security/rapidapi/rapidapi-domain-security/)
+- [RapidAPI Authentication](https://apis.io/security/rapidapi/rapidapi-authentication/)
+- [RapidAPI Domain Security](https://apis.io/security/rapidapi/rapidapi-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Rapidapi Plans Pricing](https://apis.io/plans/rapidapi/rapidapi-plans-pricing/)
+- [RapidAPI Plans Pricing](https://apis.io/plans/rapidapi/rapidapi-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Rapidapi Rate Limits](https://apis.io/rate-limits/rapidapi/rapidapi-rate-limits/)
+- [RapidAPI Rate Limits](https://apis.io/rate-limits/rapidapi/rapidapi-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Rapidapi Finops](https://apis.io/finops/rapidapi/rapidapi-finops/)
+- [RapidAPI Finops](https://apis.io/finops/rapidapi/rapidapi-finops/)
 
 ## Where to find this API
 
@@ -260,18 +310,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 40.4** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 41.5** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.7 |
-| Contract quality | 67.4 |
+| Contract quality | 75.4 |
 | Contract governance | 31.8 |
-| Operational transparency | 7.9 |
-| Developer ergonomics | 28.0 |
-| Access clarity | 28.9 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 32.7 |
+| Access clarity | 23.4 |
 
-**Agent readiness 33.2** — agent-ready
+**Agent readiness 32.6** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -296,8 +346,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 20.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 14.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/rapidapi/](https://apis.io/providers/rapidapi/).
 
