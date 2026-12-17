@@ -145,14 +145,20 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [RapidAPI Agentic Access](https://apis.io/agentic-access/rapidapi/rapidapi-agentic-access/)
 
-#### JSON Schema (66)
+#### JSON Schema (79)
 
 The data models the API reads and writes.
 
 - [Alert](https://apis.io/schemas/rapidapi/rapidapi-alert/)
 - [AlertInput](https://apis.io/schemas/rapidapi/rapidapi-alertinput/)
 - [Api](https://apis.io/schemas/rapidapi/rapidapi-api/)
+- [ApiCreateInput](https://apis.io/schemas/rapidapi/rapidapi-api-create-input/)
+- [ApiDetails](https://apis.io/schemas/rapidapi/rapidapi-api-details/)
+- [ApiEndpoint](https://apis.io/schemas/rapidapi/rapidapi-api-endpoint/)
 - [RapidAPI API Listing](https://apis.io/schemas/rapidapi/rapidapi-api-listing/)
+- [ApiSummary](https://apis.io/schemas/rapidapi/rapidapi-api-summary/)
+- [ApiUpdateInput](https://apis.io/schemas/rapidapi/rapidapi-api-update-input/)
+- [ApiVersion](https://apis.io/schemas/rapidapi/rapidapi-api-version/)
 - [ApiCreateInput](https://apis.io/schemas/rapidapi/rapidapi-apicreateinput/)
 - [ApiDetails](https://apis.io/schemas/rapidapi/rapidapi-apidetails/)
 - [ApiEndpoint](https://apis.io/schemas/rapidapi/rapidapi-apiendpoint/)
@@ -167,14 +173,8 @@ The data models the API reads and writes.
 - [AuthenticationConfig](https://apis.io/schemas/rapidapi/rapidapi-authenticationconfig/)
 - [AuthenticationConfigInput](https://apis.io/schemas/rapidapi/rapidapi-authenticationconfiginput/)
 - [Category](https://apis.io/schemas/rapidapi/rapidapi-category/)
-- [CategoryInput](https://apis.io/schemas/rapidapi/rapidapi-categoryinput/)
-- [CodeSnippet](https://apis.io/schemas/rapidapi/rapidapi-codesnippet/)
-- [Collection](https://apis.io/schemas/rapidapi/rapidapi-collection/)
-- [CollectionInput](https://apis.io/schemas/rapidapi/rapidapi-collectioninput/)
-- [Definition](https://apis.io/schemas/rapidapi/rapidapi-definition/)
-- [Endpoint](https://apis.io/schemas/rapidapi/rapidapi-endpoint/)
-- [EndpointInput](https://apis.io/schemas/rapidapi/rapidapi-endpointinput/)
-- …and 41 more published on APIs.io
+- [CategoryInput](https://apis.io/schemas/rapidapi/rapidapi-category-input/)
+- …and 54 more published on APIs.io
 
 #### JSON Structure (4)
 
@@ -236,7 +236,7 @@ Postman and Open Collection request collections.
 - [RapidAPI Gateway Alerts Schedules API](https://apis.io/collections/rapidapi/open-rapidapi-schedules-api/)
 - …and 10 more published on APIs.io
 
-#### Overlays (29)
+#### Overlays (30)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
@@ -265,7 +265,7 @@ OpenAPI overlays, including conversational phrasing for each operation.
 - [RapidAPI Security Api Phrasing Overlay](https://apis.io/overlays/rapidapi/rapidapi-security-api-phrasing-overlay/)
 - [RapidAPI Snippets Api Phrasing Overlay](https://apis.io/overlays/rapidapi/rapidapi-snippets-api-phrasing-overlay/)
 - [RapidAPI Subscriptions Api Phrasing Overlay](https://apis.io/overlays/rapidapi/rapidapi-subscriptions-api-phrasing-overlay/)
-- …and 4 more published on APIs.io
+- …and 5 more published on APIs.io
 
 #### Governance rules (2)
 
